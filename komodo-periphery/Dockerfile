@@ -1,8 +1,8 @@
 # https://developers.home-assistant.io/docs/apps/configuration#app-dockerfile
 
 # Image references are literal so Dependabot can track them
-FROM --platform=linux/amd64 ghcr.io/moghtech/komodo-binaries:2.3.4-x86_64 AS periphery-amd64
-FROM --platform=linux/arm64 ghcr.io/moghtech/komodo-binaries:2.3.4-aarch64 AS periphery-arm64
+FROM --platform=linux/amd64 ghcr.io/moghtech/komodo-binaries:2.4.0-x86_64 AS periphery-amd64
+FROM --platform=linux/arm64 ghcr.io/moghtech/komodo-binaries:2.4.0-aarch64 AS periphery-arm64
 
 # Dynamically pick the source stage based on TARGETARCH
 ARG TARGETARCH
